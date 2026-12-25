@@ -2,9 +2,12 @@
 
 ### Senior Software Engineer | React & TypeScript | Exploring AI Engineering
 
-![TV Animation](tv.gif)
-
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&width=650&lines=Senior+Software+Engineer;Building+with+React+%26+TypeScript;Passionate+about+clean+code;Exploring+LLMs+%26+Generative+AI)
+
+<p align="center">
+  <img src="./img/tv.gif" alt="TV Animation" />
+</p>
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-aselsherif-181717?style=flat-square&logo=github)](https://github.com/aselsherif)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aselsherif)
